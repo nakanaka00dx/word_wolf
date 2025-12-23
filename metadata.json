@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Werewolf: Shadows of the AI",
+  "description": "An immersive AI-powered Werewolf game where you play against LLM-driven NPCs. Experience dynamic narration, realistic NPC arguments, and strategic gameplay powered by Gemini 3 Flash.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
